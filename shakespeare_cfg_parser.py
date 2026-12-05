@@ -1,7 +1,6 @@
-# Shakespeare Sonnets CFG Parserimport nltk
+# Shakespeare Sonnets CFG Parser
+import nltk
 from nltk import CFG, ChartParser
-import re
-from collections import Counter
 
 # Define the sonnets
 sonnet3 = """Look in thy glass, and tell the face thou viewest
